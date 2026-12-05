@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h1>Create Account</h1>
+
+    <form action="/signup" method="POST">
+
+        <label>Username:</label>
+        <input type="text" name="username">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+
+        <label>Role:</label>
+        <select name="role">
+            <option value="chef">Chef</option>
+            <option value="visitor">Visitor</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Sign Up</button>
+        <br></br>
+        
+        <p>Already have an account? <a href='/login'>Login page</a></p>
+
+    </form>
+
+</body>
+</html>

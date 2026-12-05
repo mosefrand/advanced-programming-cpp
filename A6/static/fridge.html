@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>My Fridge</h1>
+
+    <h3>Add Ingredient</h3>
+    <form action="/add_to_fridge" method="POST">
+        <label>Name:</label>
+        <input type="text" name="ingredient_name" required placeholder="e.g. Tomato">
+        <br><br>
+        
+        <label>Quantity:</label>
+        <input type="number" name="quantity" min="1" required placeholder="1">
+        <br><br>
+        
+        <button type="submit">Add to Fridge</button>
+    </form>
+
+    <hr>

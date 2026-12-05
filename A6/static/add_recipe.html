@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Add New Recipe</h1>
+
+    <form action="/add_recipe" method="POST">
+        <label>Recipe Title:</label><br>
+        <input type="text" name="title" required>
+        <br><br>
+
+        <label>Ingredients (Name, Quantity):</label><br>
+        <small>Write each ingredient on a new line. Example: tomato, 5</small><br>
+        <textarea name="ingredients" rows="5" cols="40" required></textarea>
+        <br><br>
+
+        <label>Preparation Steps:</label><br>
+        <small>Write each step on a new line.</small><br>
+        <textarea name="steps" rows="8" cols="40" required placeholder="Boil water&#10;Add salt&#10;Cook pasta"></textarea>
+        <br><br>
+
+        <button type="submit">Publish Recipe</button>
+    </form>
+    <br><br>
+
+    <p><a href="/">Back to Dashboard</a></p>
+</body>
+</html>
